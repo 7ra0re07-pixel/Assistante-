@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil TV (Samsung)</title>
+<link href="https://fonts.googleapis.com/css?family=Figtree:400,600,700|Sora:600,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  Accueil TV, version pour le navigateur des TV Samsung (Tizen).
+  Copie simplifiée, écrite en JavaScript ancien (ES5) pour les navigateurs de 2016-2018.
+  La version complète (appli Android TV) est dans le dossier parent.
+-->
+<div id="bg"><div id="bg0" class="bg-img"></div><div id="bg1" class="bg-img"></div><div class="bg-veil"></div></div>
+
+<div id="stage">
+  <div class="top">
+    <div class="clock"><span id="time">--:--</span><span id="date"></span></div>
+    <div class="top-right">
+      <button class="wx-pill focusable" id="wxPill" type="button"><span id="wxIcon" class="wx-ic"></span><span id="wxTemp">--°</span><span id="wxCity" class="wx-city"></span></button>
+      <button class="round focusable" id="setBtn" type="button" aria-label="Paramètres">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <h1 class="hello" id="hello"></h1>
+
+  <div class="wx-card" id="wxCard"></div>
+
+  <h2 class="row-title">Maison</h2>
+  <div class="tiles" id="tiles"></div>
+
+  <p class="hint" id="hint">Pour Netflix, YouTube et tes applis, utilise le bouton Accueil de la télécommande Samsung.</p>
+</div>
+
+<!-- Paramètres -->
+<div class="modal" id="settings">
+  <div class="panel" id="panel">
+    <div class="tabs" id="tabs">
+      <button class="tab focusable" data-tab="ville" type="button">Météo</button>
+      <button class="tab focusable" data-tab="fond" type="button">Fond d’écran</button>
+      <button class="tab focusable" data-tab="veille" type="button">Veille</button>
+      <button class="tab focusable" data-tab="maison" type="button">Maison</button>
+      <button class="tab focusable" data-tab="fermer" type="button">Fermer</button>
+    </div>
+    <div class="pane" id="pane"></div>
+  </div>
+</div>
+
+<!-- Veille -->
+<div id="saver"><div id="sv0" class="bg-img"></div><div id="sv1" class="bg-img"></div>
+  <div class="saver-info"><div id="svTime"></div><div id="svDate"></div><div id="svWx"></div></div></div>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

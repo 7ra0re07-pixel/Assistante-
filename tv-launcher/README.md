@@ -28,6 +28,17 @@ entièrement à la télécommande.
 - Météo : Open-Meteo, sans clé. La ville se choisit dans les paramètres.
 - Appli Android TV (APK) : voir [ANDROID_TV.md](ANDROID_TV.md) et le guide d'installation `INSTALLATION_TV.md`.
 
+## Version pour TV Samsung (navigateur)
+
+Les TV Samsung (Tizen) n'installent pas d'APK. Une copie simplifiée, compatible avec leur
+navigateur (même ancien), est dans [`samsung/`](samsung/) :
+**https://7ra0re07-pixel.github.io/Assistante-/samsung/**
+
+Elle propose l'heure, la météo (ville au choix), les fonds d'écran photo, la veille et les
+tuiles Maison (Voice Monkey). Elle ne peut pas ouvrir les applis de la TV ni remplacer
+l'accueil Samsung. Ses réglages et la clé Voice Monkey restent dans le navigateur de la TV.
+La version Android TV (ce dossier) n'est pas modifiée.
+
 ## Paramètres (roue en haut à droite)
 
 Menu des rubriques à gauche, réglages à droite. Tout se pilote à la télécommande

@@ -54,7 +54,7 @@ android {
 
 def copyWebAssets = tasks.register('copyWebAssets', Sync) {
     from(rootProject.file('../tv-launcher')) {
-        exclude '*.md', '*.apk'
+        exclude '*.md', '*.apk', 'samsung/**'
     }
     into("$buildDir/generated/webassets/www")
 }
